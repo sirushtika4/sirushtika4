@@ -364,19 +364,4 @@ A network traffic analysis project exploring efficient DDoS detection using the 
 
 <br>
 
-### Contribution Activity
-
-<p align="center">
-  <img width="100%" src="assets/contributions.svg" alt="Contribution Activity"/>
-</p>
-
-<p align="center">
-  <sub>Automated using Python, GitHub Actions and GraphQL API.</sub>
-</p>
-
-<p align="center">
-  <sub>Every contribution is a step toward becoming a better engineer.</sub>
-</p>
-
----
 
